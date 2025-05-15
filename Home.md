@@ -4,8 +4,7 @@ Welcome to the Prosephone-Green wiki!
 ## Project title: 
 Gesture-Controlled Interface for remote Score board control
 Short title: Prosephone-Green
-
-## Project Topic: G) Prac Extension Topics
+Project Topic: G) Prac Extension Topics
 Gesture recognition system using Machine Learning Classification to control smart LED score board.
 
 ## Scenario Description:
@@ -23,12 +22,15 @@ Deliverables and Key Performance Indicator (5 KPIs)
 4. System is wireless and nodes can communicate using bluetooth and https protocols
 5. Visualisation of data is displayed through [Tago.io](http://tago.io/) dashboard which will include accelerometer data being received, recognised classified gestures and current expected LED screen status.
 
+## Block Diagram
+![image](https://github.com/user-attachments/assets/e3a456c3-2b21-4081-bde4-ef9bf62e26fb)
+
 ## Algorithm Schemes: 
 Machine learning approach (kNN)
 Supervised machine learning will be implemented through the k-Nearest Neighbours (kNN) algorithm to determine the classification of collected data. The model will be pre-trained on collected data, which will be manually labelled. This pretrained model will then be used for the classification of real-time data received from the sensors. This model will not be embedded but will be performed on the PC side of the project.
 
 ## DIKW Pyramid Abstraction
-<img width="431" alt="image" src="https://github.com/user-attachments/assets/4717fa83-3ebe-49b3-af87-2c3da10701f2" />
+<img width="572" alt="DIKW" src="https://github.com/user-attachments/assets/4cff41c2-75f6-4088-82e1-9a56d2da8cca" />
 
 ## Gantt Chart
 <img width="431" alt="image" src="https://github.com/user-attachments/assets/dccee896-e12d-4c71-bbda-616776070fb3" />
