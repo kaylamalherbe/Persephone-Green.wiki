@@ -38,9 +38,9 @@ Deliverables and Key Performance Indicator (5 KPIs)
 5. Visualisation of data is displayed through [Tago.io](http://tago.io/) dashboard which will include accelerometer data being received, recognised classified gestures and current expected LED screen status.
 
 
-## Algorithm Schemes: 
-Machine learning approach (kNN)
-Supervised machine learning will be implemented through the k-Nearest Neighbours (kNN) algorithm to determine the classification of collected data. The model will be pre-trained on collected data, which will be manually labelled. This pretrained model will then be used for the classification of real-time data received from the sensors. This model will not be embedded but will be performed on the PC side of the project.
+## Algorithm Schemes
+Machine learning approach
+Supervised machine learning will be implemented through the Random Forest algorithm to determine the classification of collected data. This is ideal for the sensors we have chosen (accelerometer and gyroscope) as it has the ability to handle noisy or nonlinear sensor readings which makes this algorithm more robust in real world practical applications.The process of building multiple decision tress and combining their outputs is ideal for our pattern recognition task, especially for data within a time series where gestures are a combination of movements over a time frame.  Additionally, it requires relatively little hyperparameter tuning and performs well even with limited datasets, making it a practical and efficient choice for real-time or resource-constrained systems. 
 
 ## DIKW Pyramid Abstraction
 <img width="572" alt="DIKW" src="https://github.com/user-attachments/assets/4cff41c2-75f6-4088-82e1-9a56d2da8cca" />
