@@ -65,3 +65,6 @@ As the project manager, I will coordinate deadlines, task allocation and ensure 
 
 Erik Crispin - Embedded Systems Engineer & Sensor Integration Lead \
 As the sensor integration lead, it will be my responsibility to retrieve and manage sensor data on the wearable node. This includes processing the data to filter unrealistic data and packaging for reliable bluetooth transfer to the base node. I will also manage writing to the LED screen from the actuator node to display score and general game information.
+
+Lillian Kolb - Communication Protocol Lead & Systems Architect \
+As node communications lead, I will be in charge of receiving Bluetooth data containing sensor data, and transporting said data to appropriate nodes within the system. This encompasses Bluetooth communication between the base, mobile and actuator node, UART communication between the base and PC node and HTTP communication between the PC node and web dashboard. 
