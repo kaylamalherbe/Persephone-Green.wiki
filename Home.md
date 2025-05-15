@@ -27,6 +27,7 @@ The accelerometer produces data in units of acceleration (velocity over time_ an
 ## Block Diagram
 ![image](https://github.com/user-attachments/assets/e3a456c3-2b21-4081-bde4-ef9bf62e26fb)
 
+## Message Protocol Diagram
 
 ## KPIs
 Deliverables and Key Performance Indicator (5 KPIs)
