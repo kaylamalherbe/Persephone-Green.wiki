@@ -1,28 +1,31 @@
 Welcome to the Prosephone-Green wiki!
 # Milestone Project Plan
 
-## Project title: 
+## Project title
 Gesture-Controlled Interface for remote Score board control
 Short title: Prosephone-Green
 Project Topic: G) Prac Extension Topics
 Gesture recognition system using Machine Learning Classification to control smart LED score board.
 
-## Scenario Description:
+## Scenario Description
 On local sporting fields, there are often cases where fans and players are left in the dark in terms of the game’s score and match time, usually due to the lack of scoring volunteers. 
 
 The proposed solution is a Gesture-Controlled Interface for remote score board control. This would consist of a wearable device worn by the referee, which would connect to a wireless system to recognise the hand gestures of the device to control a smart LED scoreboard. The wearable device will be the M5Core2 board which has onboard sensors, including an accelerometer and gyroscope, will be used to measure data to indicate the gestures. The data will be processed through a machine learning algorithm to classify the type of movements signalled by the user. This classification will be used to send signals to the Smart LED Board to display scores and other game information. Specifically, this project will be applied to Rubgy games and the scoring system attach to this sport.
 
 The wireless system will consist of a base node, a PC node, the wearable device and the RGB LED matrix. All boards will wirelessly communicate through bluetooth and MQTT protocols.
 
-## Required boards:
+## Required Devices
 Wearable device: M2Core5 with accelerometer and gyroscope 
 Base node: nrf52840dk 
 Accuator: RGB LED Matrix
 Mobile node: Disco
-Web-dashboard
-Tago.io
+Web-dashboard: Tago.io
 
-The accelerometer produces data in units of acceleration (velocity over time_ and the gyroscope produces data in units of rotational velocity. With these two sensor inputs the system will be able to detect direction and speed of movement to get accurate tracking. 
+## System Integration
+The system integrates two key motion sensors: an accelerometer and a gyroscope, providing full sensor coverage for tracking movement and orientation. 
+The accelerometer measures linear acceleration along the X, Y, and Z axes, typically in units of meters per second squared (m/s²). This data allows the system to determine changes in velocity and direction of movement in 3D space.
+The gyroscope measures angular velocity, or how fast the device is rotating around each axis, usually in degrees per second (°/s) or radians per second (rad/s). This rotational data enables the system to detect changes in orientation and maintain accurate heading information over time.
+These two will be inputs will be combined within the ML model to produce a classification of the movement. As no position vectors are required there is more requirement for datafusion for precise coordinates. 
 
 ## Block Diagram
 ![image](https://github.com/user-attachments/assets/e3a456c3-2b21-4081-bde4-ef9bf62e26fb)
