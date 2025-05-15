@@ -14,6 +14,20 @@ The proposed solution is a Gesture-Controlled Interface for remote score board c
 
 The wireless system will consist of a base node, a PC node, the wearable device and the RGB LED matrix. All boards will wirelessly communicate through bluetooth and MQTT protocols.
 
+## Required boards:
+Wearable device: M2Core5 with accelerometer and gyroscope 
+Base node: nrf52840dk 
+Accuator: RGB LED Matrix
+Mobile node: Disco
+Web-dashboard
+Tago.io
+
+The accelerometer produces data in units of acceleration (velocity over time_ and the gyroscope produces data in units of rotational velocity. With these two sensor inputs the system will be able to detect direction and speed of movement to get accurate tracking. 
+
+## Block Diagram
+![image](https://github.com/user-attachments/assets/e3a456c3-2b21-4081-bde4-ef9bf62e26fb)
+
+
 ## KPIs
 Deliverables and Key Performance Indicator (5 KPIs)
 1. System includes a wearable accelerometer and gyroscope sensor that can collect and send data to the base node.
@@ -22,8 +36,6 @@ Deliverables and Key Performance Indicator (5 KPIs)
 4. System is wireless and nodes can communicate using bluetooth and https protocols
 5. Visualisation of data is displayed through [Tago.io](http://tago.io/) dashboard which will include accelerometer data being received, recognised classified gestures and current expected LED screen status.
 
-## Block Diagram
-![image](https://github.com/user-attachments/assets/e3a456c3-2b21-4081-bde4-ef9bf62e26fb)
 
 ## Algorithm Schemes: 
 Machine learning approach (kNN)
