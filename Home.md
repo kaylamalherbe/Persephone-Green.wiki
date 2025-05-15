@@ -53,7 +53,7 @@ Machine learning approach
 Supervised machine learning will be implemented through the Random Forest algorithm to determine the classification of collected data. This is ideal for the sensors we have chosen (accelerometer and gyroscope) as it has the ability to handle noisy or nonlinear sensor readings which makes this algorithm more robust in real world practical applications.The process of building multiple decision tress and combining their outputs is ideal for our pattern recognition task, especially for data within a time series where gestures are a combination of movements over a time frame.  Additionally, it requires relatively little hyperparameter tuning and performs well even with limited datasets, making it a practical and efficient choice for real-time or resource-constrained systems. 
 
 ## DIKW Pyramid Abstraction
-<img width="572" alt="DIKW" src="https://github.com/user-attachments/assets/4cff41c2-75f6-4088-82e1-9a56d2da8cca" />
+![image](https://github.com/user-attachments/assets/f39410e5-eb93-48c2-a64d-0a76690fee6f)
 
 ## Gantt Chart
 <img width="431" alt="image" src="https://github.com/user-attachments/assets/dccee896-e12d-4c71-bbda-616776070fb3" />
