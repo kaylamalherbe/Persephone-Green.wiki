@@ -36,6 +36,9 @@ These two will be inputs will be combined within the ML model to produce a class
 
 ![image](https://github.com/user-attachments/assets/120b5a10-4d29-4501-8cba-6891dbe37d88)
 
+![image](https://github.com/user-attachments/assets/fc5dc9f7-2ee5-4578-89fe-1bdf261ad1e5)
+
+
 ## KPIs
 Deliverables and Key Performance Indicator (5 KPIs)
 1. System includes a wearable accelerometer and gyroscope sensor that can collect and send data to the base node.
