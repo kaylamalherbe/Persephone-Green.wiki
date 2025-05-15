@@ -1,4 +1,4 @@
-Welcome to the Prosephone-Green wiki!
+Welcome to the Persephone-Green wiki!
 # Milestone Project Plan
 
 ## Project title
