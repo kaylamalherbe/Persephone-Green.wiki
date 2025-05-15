@@ -32,6 +32,9 @@ These two will be inputs will be combined within the ML model to produce a class
 ![image](https://github.com/user-attachments/assets/e3a456c3-2b21-4081-bde4-ef9bf62e26fb)
 
 ## Message Protocol Diagram
+![image](https://github.com/user-attachments/assets/f77c80b5-044c-4f55-8534-b18d015d9e5f)
+
+![image](https://github.com/user-attachments/assets/120b5a10-4d29-4501-8cba-6891dbe37d88)
 
 ## KPIs
 Deliverables and Key Performance Indicator (5 KPIs)
