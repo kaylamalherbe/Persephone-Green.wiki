@@ -2,10 +2,10 @@ Welcome to the Prosephone-Green wiki!
 # Milestone Project Plan
 
 ## Project title
-Gesture-Controlled Interface for remote Score board control
-Short title: Prosephone-Green
-Project Topic: G) Prac Extension Topics
-Gesture recognition system using Machine Learning Classification to control smart LED score board.
+Gesture-Controlled Interface for remote Score board control \
+Short title: Prosephone-Green \
+Project Topic: G) Prac Extension Topics \
+Gesture recognition system using Machine Learning Classification to control smart LED score board. \
 
 ## Scenario Description
 On local sporting fields, there are often cases where fans and players are left in the dark in terms of the game’s score and match time, usually due to the lack of scoring volunteers. 
@@ -15,10 +15,10 @@ The proposed solution is a Gesture-Controlled Interface for remote score board c
 The wireless system will consist of a base node, a PC node, the wearable device and the RGB LED matrix. All boards will wirelessly communicate through bluetooth and MQTT protocols.
 
 ## Required Devices
-Wearable device: M2Core5 with accelerometer and gyroscope 
-Base node: nrf52840dk 
-Accuator: RGB LED Matrix
-Mobile node: Disco
+- Wearable device: M2Core5 with accelerometer and gyroscope 
+- Base node: nrf52840dk 
+- Accuator: RGB LED Matrix
+- Mobile node: Disco
 Web-dashboard: Tago.io
 
 ## System Integration
