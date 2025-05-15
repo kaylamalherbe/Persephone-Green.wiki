@@ -54,7 +54,7 @@ Supervised machine learning will be implemented through the Random Forest algori
 
 
 ## Team roles
-Kayla Malherbe - Project Manager and Machine Learning Engineer & Data Analyst
+Kayla Malherbe - Project Manager and Machine Learning Engineer & Data Analyst \
 As the project manager, I will coordinate deadlines, task allocation and ensure communication in the team. As the Machine learning lead and data analyst I will handle creating the ML model and orchestrate the collection of data to train the model as well as evaluating the success of the model through data analytics. Important analytics will also be displayed through a dashboard, which I will design.
 
 Erik Crispin - Embedded Systems Engineer & Sensor Integration Lead \
