@@ -3,7 +3,7 @@ Welcome to the Persephone-Green wiki!
 
 ## Project title
 Gesture-Controlled Interface for remote Score board control \
-Short title: Prosephone-Green \
+Short title: Persephone-Green \
 Project Topic: G) Prac Extension Topics \
 Gesture recognition system using Machine Learning Classification to control smart LED score board. 
 
