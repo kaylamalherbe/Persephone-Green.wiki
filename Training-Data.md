@@ -43,6 +43,10 @@ This is the combined data for accelerometer. First half is no movement and secon
 ![image](https://github.com/user-attachments/assets/26f2d876-63dc-4d06-8bb0-b4941002cd62)
 
 
+
+New Data:
+![image](https://github.com/user-attachments/assets/a3f50695-4ab0-41b3-8b26-b70571c78c6b)
+
 Test output trialling different window sizes:
 Trial Window Size:  10
 Accuracy: 0.83
@@ -171,5 +175,9 @@ Best result was with window 24
 
 
 This is because the movements were recorded with about 20-30 datapoints each. When we look at the final data sets we will set this window size to the  average time of the movements.
+
+
+## Testing based on unseen data
+![image](https://github.com/user-attachments/assets/c43a5f82-1f14-42f1-9e8b-f7b4895eb22d)
 
 
