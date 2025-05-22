@@ -163,3 +163,13 @@ Predicted: No movement
 237 237
 
 
+## Result Analysis:
+Best result was with window 24
+![image](https://github.com/user-attachments/assets/ddaa1fd8-776c-47b1-bf93-37852f5c658a)
+
+![image](https://github.com/user-attachments/assets/b4edaf42-aff2-4f57-982f-1ff3431adf03)
+
+
+This is because the movements were recorded with about 20-30 datapoints each. When we look at the final data sets we will set this window size to the  average time of the movements.
+
+
