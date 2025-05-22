@@ -100,3 +100,66 @@ Predicted: Move
 (279, 2)
 0
 279 279
+
+## Updated Category Classificaiton using BTN
+Results:
+Trial Window Size:  10
+Accuracy: 0.90
+
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.86      0.99      0.92        67
+           1       0.98      0.80      0.88        55
+
+    accuracy                           0.90       122
+   macro avg       0.92      0.89      0.90       122
+weighted avg       0.91      0.90      0.90       122
+
+Predicted: No movement
+
+(247, 2)
+0
+247 247
+
+
+Trial Window Size:  20
+Accuracy: 0.91
+
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.92      0.93      0.92        70
+           1       0.90      0.88      0.89        49
+
+    accuracy                           0.91       119
+   macro avg       0.91      0.90      0.90       119
+weighted avg       0.91      0.91      0.91       119
+
+Predicted: Move
+
+(240, 2)
+0
+240 240
+
+
+Trial Window Size:  24
+Accuracy: 0.94
+
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.96      0.95      0.95        76
+           1       0.91      0.93      0.92        42
+
+    accuracy                           0.94       118
+   macro avg       0.93      0.94      0.94       118
+weighted avg       0.94      0.94      0.94       118
+
+Predicted: No movement
+
+(237, 2)
+0
+237 237
+
+
