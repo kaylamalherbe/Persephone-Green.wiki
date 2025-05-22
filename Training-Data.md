@@ -42,3 +42,61 @@ Anyways this data was still used for initial training
 This is the combined data for accelerometer. First half is no movement and second half is movement data
 ![image](https://github.com/user-attachments/assets/26f2d876-63dc-4d06-8bb0-b4941002cd62)
 
+
+Test output trialling different window sizes:
+Trial Window Size:  10
+Accuracy: 0.83
+
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.78      0.92      0.84        72
+           1       0.90      0.73      0.81        71
+
+    accuracy                           0.83       143
+   macro avg       0.84      0.82      0.82       143
+weighted avg       0.84      0.83      0.82       143
+
+Predicted: No movement
+
+(288, 2)
+0
+288 288
+
+Trial Window Size:  20
+Accuracy: 0.78
+
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.79      0.82      0.81        79
+           1       0.75      0.72      0.74        60
+
+    accuracy                           0.78       139
+   macro avg       0.77      0.77      0.77       139
+weighted avg       0.78      0.78      0.78       139
+
+Predicted: Move
+
+(282, 2)
+0
+282 282
+
+Trial Window Size:  24
+Accuracy: 0.78
+
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.77      0.80      0.79        69
+           1       0.79      0.77      0.78        69
+
+    accuracy                           0.78       138
+   macro avg       0.78      0.78      0.78       138
+weighted avg       0.78      0.78      0.78       138
+
+Predicted: Move
+
+(279, 2)
+0
+279 279
