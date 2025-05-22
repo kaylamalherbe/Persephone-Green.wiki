@@ -1,7 +1,7 @@
 Transform Data to windowing:
 The following method was used to take the raw data into format data for training the model. We want to look at series data rather than individual points, so we set a window size and transform the data to be a series of values. 
 
-'''
+```
 #Applying example code to acceleromotor code
 import pandas as pd
 from sklearn.model_selection import train_test_split
@@ -30,7 +30,7 @@ while col <= window:
   col += 1
 
 df.to_csv('test_train_data_wd' + str(window) + '.csv', index=False)
-'''
+```
 
 Initial Training:
 Initially, while using M5Core data collected was non-moving data and moving data.
