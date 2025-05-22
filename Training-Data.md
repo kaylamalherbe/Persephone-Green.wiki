@@ -181,3 +181,36 @@ This is because the movements were recorded with about 20-30 datapoints each. Wh
 ![image](https://github.com/user-attachments/assets/c43a5f82-1f14-42f1-9e8b-f7b4895eb22d)
 
 
+Trial Window Size:  24
+Accuracy: 0.97
+
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.97      0.97      0.97        70
+           1       0.96      0.96      0.96        484
+
+    accuracy                           0.97       118
+   macro avg       0.96      0.96      0.96       118
+weighted avg       0.97      0.97      0.97       118
+
+Accuracy for unseen data: 0.84
+
+Classification Report  for unseen data:
+               precision    recall  f1-score   support
+
+           0       0.92      0.83      0.87       722
+           1       0.75      0.87      0.81       419
+
+    accuracy                           0.84      1141
+   macro avg       0.83      0.85      0.84      1141
+weighted avg       0.86      0.84      0.85      1141
+
+![image](https://github.com/user-attachments/assets/794fce12-cc4b-4345-baaa-c42709de2ebf)
+
+
+![image](https://github.com/user-attachments/assets/de540acf-34f1-4928-8bbc-50ec56ff1409)
+
+
+We can see that accuracy goes down from 0.97 to 0.84 which isn't too bad but is still undesirable. The brainstormed solution is to try train it on a larger dataset and then test it on live data.
+
