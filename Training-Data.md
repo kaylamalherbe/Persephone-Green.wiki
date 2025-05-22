@@ -1,5 +1,44 @@
+Transform Data to windowing:
+The following method was used to take the raw data into format data for training the model. We want to look at series data rather than individual points, so we set a window size and transform the data to be a series of values. 
+
+'''
+#Applying example code to acceleromotor code
+import pandas as pd
+from sklearn.model_selection import train_test_split
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.metrics import accuracy_score, classification_report
+import warnings
+import matplotlib.pyplot as plt
+warnings.filterwarnings('ignore')
+
+# load in test data set
+csv = "raw_data.csv"
+sensor_data = pd.read_csv(csv)
+
+# Create new df based on input data to apply windowing
+window = 24
+df = pd.DataFrame()
+df['Category'] = sensor_data['Category'][(window-1):]
+col = 1
+while col <= window:
+  df['Ax_' + str(col)] = sensor_data['Ax'][(col-1):-(window -  1)]
+  df['Ay_' + str(col)] = sensor_data['Ay'][(col-1):-(window -  1)]
+  df['Az_' + str(col)] = sensor_data['Az'][(col-1):-(window -  1)]
+  df['Gx_' + str(col)] = sensor_data['Gx'][(col-1):-(window -  1)]
+  df['Gy_' + str(col)] = sensor_data['Gy'][(col-1):-(window -  1)]
+  df['Gz_' + str(col)] = sensor_data['Gz'][(col-1):-(window -  1)]
+  col += 1
+
+df.to_csv('test_train_data_wd' + str(window) + '.csv', index=False)
+'''
+
 Initial Training:
 Initially, while using M5Core data collected was non-moving data and moving data.
 The t-sne visualisation of this data is as follows:
 ![image](https://github.com/user-attachments/assets/f99e402f-4c86-437d-995b-10eafe1035cb)
 The issue with this initial training was we recorded two data sets, one moving and one none moving and then categorised the first data set as moving and the second all as non moving however within the moving data there were stationary points. So as we see in the t-sne graph there is a lot of overlapping between the characteristics of moving and non0moving data as they are not accurately categorised. To fix this in the next training model we will add a button to record exactly when the movement is occurring and all other data will be categorised differently. 
+
+Anyways this data was still used for initial training
+This is the combined data for accelerometer. First half is no movement and second half is movement data
+![image](https://github.com/user-attachments/assets/26f2d876-63dc-4d06-8bb0-b4941002cd62)
+
