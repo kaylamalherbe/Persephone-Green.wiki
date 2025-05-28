@@ -5,7 +5,7 @@ processing. It also receives classification data from UART and broadcasts Blueto
 
 ## Bluetooth transmission  
 
-Throughout the task, it was found that connection-less Bluetooth advertising faced limitations with data transfer, especially in areas with significant amounts of Bluetooth traffic. To resolve this issue, the group opted to use connection-oriented Bluetooth LE transfer. This significantly improved the transmission speed (\~1 read per 100ms compared to 2~3 reads per second).  
+Throughout the task, it was found that connection-less Bluetooth advertising faced limitations with data transfer, especially in areas with significant amounts of Bluetooth traffic. To resolve this issue, the group opted to use connection-oriented Bluetooth LE transfer. This significantly improved the transmission speed between the mobile and base node (\~1 read per 100ms compared to 2~3 reads per second).  
 
 ## Flashing the NRF52840DK  
 
