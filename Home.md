@@ -68,3 +68,6 @@ As the sensor integration lead, it will be my responsibility to retrieve and man
 
 Lillian Kolb - Communication Protocol Lead & Systems Architect \
 As node communications lead, I will be in charge of receiving Bluetooth data containing sensor data, and transporting said data to appropriate nodes within the system. This encompasses Bluetooth communication between the base, mobile and actuator node, UART communication between the base and PC node and HTTP communication between the PC node and web dashboard. 
+
+## Poster  
+![image](https://github.com/user-attachments/assets/e8336f07-7d63-4954-ba5a-fd4b4e891f95)  
