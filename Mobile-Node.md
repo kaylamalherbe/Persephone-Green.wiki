@@ -4,6 +4,6 @@ The mobile node is composed of a B-L4S5I-IOT01A Discovery Kit and a portable cha
 # Flashing
 To flash to the disco board, use the following commands:\
 Build:\
-west build -b disco_l475_iot1 ~/csse4011/repo/mycode/project/lsm6dsl --pristine\
+west build -b disco_l475_iot1 $FILEPATH$/lsm6dsl --pristine\
 Flash:\
 west flash --runner jlink
